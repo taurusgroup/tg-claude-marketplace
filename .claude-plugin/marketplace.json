@@ -51,7 +51,7 @@
     {
       "name": "protect",
       "displayName": "Taurus-PROTECT",
-      "description": "Taurus-PROTECT over MCP: local DEV daemon and the INT deployment.",
+      "description": "Taurus-PROTECT over MCP: local DEV daemon and the INT and ACC deployments.",
       "category": "development",
       "source": "./plugins/protect"
     },

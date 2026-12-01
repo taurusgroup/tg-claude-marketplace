@@ -1,8 +1,8 @@
 {
   "name": "protect",
   "displayName": "Taurus-PROTECT",
-  "version": "0.3.0",
-  "description": "Taurus-PROTECT over MCP: local DEV daemon and the INT deployment.",
+  "version": "0.4.0",
+  "description": "Taurus-PROTECT over MCP: local DEV daemon and the INT and ACC deployments.",
   "userConfig": {
     "dev_endpoint": {
       "type": "string",
@@ -15,6 +15,12 @@
       "title": "Taurus-PROTECT MCP endpoint (INT)",
       "description": "Supplied centrally via managed settings. Include the /mcp path.",
       "default": "https://tg-protect-mcpd-da4bda3b678a1b21.int.t-dx.com/mcp"
+    },
+    "acc_endpoint": {
+      "type": "string",
+      "title": "Taurus-PROTECT MCP endpoint (ACC)",
+      "description": "Supplied centrally via managed settings. Include the /mcp path.",
+      "default": "https://tg-protect-mcpd-cb3cab5c124b1a53.acc.t-dx.com/mcp"
     }
   }
 }
