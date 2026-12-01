@@ -7,6 +7,10 @@
     "protect-int": {
       "type": "http",
       "url": "${user_config.int_endpoint}"
+    },
+    "protect-acc": {
+      "type": "http",
+      "url": "${user_config.acc_endpoint}"
     }
   }
 }
